@@ -49,14 +49,22 @@
   margin-bottom: 30px;
 }
 
+/* Card copy stays on Inter: it is dense, small, and sits on white — the
+ * conditions a text serif is least suited to. Prose keeps the serif. */
 .worklist__title {
-  font-size: 15px;
-  margin: 0;
+  font-family: var(--font-ui);
+  font-weight: 620;
+  font-size: 1rem;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+  margin: 0 0 6px 0;
   padding: 0;
 }
 .worklist__subtitle {
-  font-size: 12px;
-  line-height: 1.2;
+  font-family: var(--font-ui);
+  font-size: 0.845rem;
+  line-height: 1.5;
 }
 
 .worklist__button-box {

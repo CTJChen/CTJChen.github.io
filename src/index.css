@@ -1,13 +1,48 @@
+:root {
+  /* Type roles.
+   * Inter carries structure — headings, names, navigation, buttons, captions.
+   * Source Serif 4 carries running prose, where the reading actually happens. */
+  --font-ui: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-prose: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Courier New",
+    monospace;
+
+  /* Section titles: 32px on a phone, 44px on a desktop.
+   * The fluid term is wrapped in calc() deliberately — a bare `+` inside
+   * clamp() parses fine in a normal declaration, but the custom-properties
+   * plugin in this react-scripts version fails on it. */
+  --step-title: clamp(2rem, calc(1.5rem + 1.7vw), 2.75rem);
+  --step-prose: 1.125rem;
+  --step-ui: 0.97rem;
+
+  --tracking-title: -0.026em;
+  --tracking-ui: -0.012em;
+
+  --leading-title: 1.12;
+  --leading-prose: 1.7;
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  font-family: var(--font-prose);
+  font-size: var(--step-prose);
+  line-height: var(--leading-prose);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Form elements never inherit font-family, so without this every button and
+ * the whole contact form render in the browser default rather than Inter. */
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-ui);
+  font-size: var(--step-ui);
+  font-weight: 500;
+  letter-spacing: var(--tracking-ui);
+}
+
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+  font-family: var(--font-mono);
 }

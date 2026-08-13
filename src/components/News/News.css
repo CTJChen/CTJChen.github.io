@@ -7,11 +7,21 @@
 }
 
 .news__title {
-  font-family: "Playball";
+  font-family: var(--font-ui);
+  font-weight: 640;
   margin: 0;
   padding: 0;
-  font-size: 50px;
+  font-size: var(--step-title);
+  line-height: var(--leading-title);
+  letter-spacing: var(--tracking-title);
+  text-wrap: balance;
   text-align: left;
+}
+
+.news__text {
+  font-family: var(--font-prose);
+  font-size: var(--step-prose);
+  line-height: var(--leading-prose);
 }
 
 .news__list-box {
