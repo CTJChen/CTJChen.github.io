@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#282c34">
+  <title>Chien-Ting Chen, Astrophysicist</title>
+  <meta name="description"
+    content="Chien-Ting J. Chen — Senior Scientist at NASA Marshall Space Flight Center and Lead of the IXPE Science Operations Center, working on supermassive black holes, galaxy evolution and X-ray polarimetry.">
+  <link rel="icon" href="./CTfavicon.ico">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="preload" href="./fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/SourceSerif4-latin.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+
+<body>
+
+  <!-- Icon sprite. Each <symbol> is referenced below with <use>, so the path
+       data appears once no matter how many times the icon is drawn.
+       Icons from Font Awesome Free 5 (CC BY 4.0) — fontawesome.com/license -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-bars" viewBox="0 0 448 512"><path d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"/></symbol>
+  <symbol id="i-times" viewBox="0 0 352 512"><path d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 576 512"><path d="M280.37 148.26L96 300.11V464a16 16 0 0 0 16 16l112.06-.29a16 16 0 0 0 15.92-16V368a16 16 0 0 1 16-16h64a16 16 0 0 1 16 16v95.64a16 16 0 0 0 16 16.05L464 480a16 16 0 0 0 16-16V300L295.67 148.26a12.19 12.19 0 0 0-15.3 0zM571.6 251.47L488 182.56V44.05a12 12 0 0 0-12-12h-56a12 12 0 0 0-12 12v72.61L318.47 43a48 48 0 0 0-61 0L4.34 251.47a12 12 0 0 0-1.6 16.9l25.5 31A12 12 0 0 0 45.15 301l235.22-193.74a12.19 12.19 0 0 1 15.3 0L530.9 301a12 12 0 0 0 16.9-1.6l25.5-31a12 12 0 0 0-1.7-16.93z"/></symbol>
+  <symbol id="i-mobile" viewBox="0 0 320 512"><path d="M272 0H48C21.5 0 0 21.5 0 48v416c0 26.5 21.5 48 48 48h224c26.5 0 48-21.5 48-48V48c0-26.5-21.5-48-48-48zM160 480c-17.7 0-32-14.3-32-32s14.3-32 32-32 32 14.3 32 32-14.3 32-32 32z"/></symbol>
+  <symbol id="i-mail-bulk" viewBox="0 0 576 512"><path d="M160 448c-25.6 0-51.2-22.4-64-32-64-44.8-83.2-60.8-96-70.4V480c0 17.67 14.33 32 32 32h256c17.67 0 32-14.33 32-32V345.6c-12.8 9.6-32 25.6-96 70.4-12.8 9.6-38.4 32-64 32zm128-192H32c-17.67 0-32 14.33-32 32v16c25.6 19.2 22.4 19.2 115.2 86.4 9.6 6.4 28.8 25.6 44.8 25.6s35.2-19.2 44.8-22.4c92.8-67.2 89.6-67.2 115.2-86.4V288c0-17.67-14.33-32-32-32zm256-96H224c-17.67 0-32 14.33-32 32v32h96c33.21 0 60.59 25.42 63.71 57.82l.29-.22V416h192c17.67 0 32-14.33 32-32V192c0-17.67-14.33-32-32-32zm-32 128h-64v-64h64v64zm-352-96c0-35.29 28.71-64 64-64h224V32c0-17.67-14.33-32-32-32H96C78.33 0 64 14.33 64 32v192h96v-32z"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 512 512"><path d="M505.12019,19.09375c-1.18945-5.53125-6.65819-11-12.207-12.1875C460.716,0,435.507,0,410.40747,0,307.17523,0,245.26909,55.20312,199.05238,128H94.83772c-16.34763.01562-35.55658,11.875-42.88664,26.48438L2.51562,253.29688A28.4,28.4,0,0,0,0,264a24.00867,24.00867,0,0,0,24.00582,24H127.81618l-22.47457,22.46875c-11.36521,11.36133-12.99607,32.25781,0,45.25L156.24582,406.625c11.15623,11.1875,32.15619,13.15625,45.27726,0l22.47457-22.46875V488a24.00867,24.00867,0,0,0,24.00581,24,28.55934,28.55934,0,0,0,10.707-2.51562l98.72834-49.39063c14.62888-7.29687,26.50776-26.5,26.50776-42.85937V312.79688c72.59753-46.3125,128.03493-108.40626,128.03493-211.09376C512.07526,76.5,512.07526,51.29688,505.12019,19.09375ZM384.04033,168A40,40,0,1,1,424.05,128,40.02322,40.02322,0,0,1,384.04033,168Z"/></symbol>
+  <symbol id="i-github" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></symbol>
+  <symbol id="i-google" viewBox="0 0 488 512"><path d="M488 261.8C488 403.3 391.1 504 248 504 110.8 504 0 393.2 0 256S110.8 8 248 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9C258.5 52.6 94.3 116.6 94.3 256c0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9H248v-85.3h236.1c2.3 12.7 3.9 24.9 3.9 41.4z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 448 512"><path d="M448 360V24c0-13.3-10.7-24-24-24H96C43 0 0 43 0 96v320c0 53 43 96 96 96h328c13.3 0 24-10.7 24-24v-16c0-7.5-3.5-14.3-8.9-18.7-4.2-15.4-4.2-59.3 0-74.7 5.4-4.3 8.9-11.1 8.9-18.6zM128 134c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm0 64c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm253.4 250H96c-17.7 0-32-14.3-32-32 0-17.6 14.4-32 32-32h285.4c-1.9 17.1-1.9 46.9 0 64z"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></symbol>
+</svg>
+
+  <header class="header">
+    <div class="header__text-box">
+      <h1 class="header__text">Hi, I am Chien-Ting Chen. I lead the IXPE Science Operations Center at NASA
+        MSFC.</h1>
+    </div>
+    <!-- To bring the News section back, restore the "News" link here and in
+         the floating nav below, and remove `hidden` from <section id="news">. -->
+    <nav class="header__button-box" aria-label="Main">
+      <a class="header__button" href="#about">About Me</a>
+      <a class="header__button" href="#research">Research</a>
+      <a class="header__button" href="#work">Mission Work</a>
+      <a class="header__button" href="#service">Service</a>
+      <a class="header__button" href="#contact">Contact Me</a>
+    </nav>
+  </header>
+
+  <button class="navButton" id="navOpen" type="button" aria-expanded="false" aria-controls="navPanel"
+    aria-label="Open navigation">
+    <svg class="icon" aria-hidden="true"><use href="#i-bars"></use></svg>
+  </button>
+
+  <nav class="nav" id="navPanel" aria-label="Section navigation" hidden>
+    <button class="nav__icon" id="navClose" type="button" aria-label="Close navigation">
+      <svg class="icon" aria-hidden="true"><use href="#i-times"></use></svg>
+    </button>
+    <a class="nav__button" href="#about">About</a>
+    <a class="nav__button" href="#research">Research</a>
+    <a class="nav__button" href="#work">Work</a>
+    <a class="nav__button" href="#service">Service</a>
+    <a class="nav__button" href="#contact">Contact</a>
+  </nav>
+
+  <main>
+
+    <!-- ---------------- About ---------------- -->
+    <section class="about" id="about">
+      <div class="about__img-box">
+        <img src="./images/avatar.png" alt="Chien-Ting Chen" class="about__img" width="200" height="200">
+        <h2 class="about__name">Chien-Ting J. Chen</h2>
+        <h2 class="about__name">(陳建廷)</h2>
+        <h2 class="about__name">Senior Scientist, USRA<br>NASA Marshall Space Flight&nbsp;Center</h2>
+        <a href="./images/cv_ctchen.pdf" target="_blank" rel="noreferrer" class="about__button-link">
+          <span class="button-outline">Here is my CV</span>
+        </a>
+      </div>
+
+      <div class="about__text-box">
+        <h2 class="section__title">About me</h2>
+        <p class="about__text">I'm an X-ray astrophysicist in the
+          <a class="about__link" target="_blank" rel="noreferrer" href="https://wwwastro.msfc.nasa.gov/">X-ray
+            group</a> at NASA's Marshall Space Flight Center in Huntsville, Alabama, where I am a Senior Scientist
+          with the Universities Space Research Association. I lead the Science Operations Center for
+          <a class="about__link" target="_blank" rel="noreferrer" href="https://ixpe.msfc.nasa.gov/">IXPE</a>, NASA's
+          Imaging X-ray Polarimetry Explorer, directing the mission's science program from observation planning
+          through data validation and delivery.
+        </p>
+        <p class="about__text">Before MSFC I was a postdoctoral scholar at
+          <a class="about__link" target="_blank" rel="noreferrer"
+            href="http://personal.psu.edu/wnb3/index.html">Professor&nbsp;Niel&nbsp;Brandt</a>'s group at
+          Pennsylvania&nbsp;State&nbsp;University, where I was lead Co-Investigator for the XMM-SERVS multi-year
+          heritage survey. I earned my Ph.D. in astrophysics from
+          <a class="about__link" target="_blank" rel="noreferrer"
+            href="http://physics.dartmouth.edu/">Dartmouth&nbsp;College</a>, supervised by
+          <a class="about__link" target="_blank" rel="noreferrer"
+            href="http://www.dartmouth.edu/~hickox/">Professor&nbsp;Ryan&nbsp;Hickox</a>, and my B.Sc. in physics and
+          M.Sc. in astronomy from
+          <a class="about__link" target="_blank" rel="noreferrer"
+            href="http://phys.web.nthu.edu.tw/bin/home.php">National&nbsp;Tsing&nbsp;Hua&nbsp;University</a> in Taiwan.
+        </p>
+      </div>
+    </section>
+
+    <!-- ---------------- Research ---------------- -->
+    <section class="band" id="research">
+      <h2 class="section__title">Research</h2>
+      <p class="band__intro">I study how supermassive black holes grow and how that growth is tied to the galaxies
+        around them — using X-ray polarimetry to get at the geometry of accreting systems, hard X-rays to find the
+        obscured black holes that softer bands miss, and wide-area surveys to turn individual detections into
+        populations.</p>
+      <div class="band__actions">
+        <a class="button-outline" href="./research.html">Research in detail</a>
+      </div>
+    </section>
+
+    <!-- ================== News ==================
+         Hidden and empty for now, ready for whenever there is something to say.
+
+         TO ADD A NEWS ITEM:
+           1. Pick one of the three templates below and copy it.
+           2. Remove the comment markers wrapping your copy.
+           3. Delete the word "hidden" from the section tag just below.
+           4. Put the News links back into the two navs near the top of this
+              file, alongside the other links there:
+                <a class="header__button" href="#news">News Update</a>
+                <a class="nav__button" href="#news">News</a>
+
+         Note: HTML comments cannot be nested. Take the markers off the
+         template you are using, or the rest of the section will vanish.
+    -->
+    <section class="news" id="news" hidden>
+      <h2 class="section__title">News update</h2>
+      <ul class="news__list-box">
+
+        <!-- TEMPLATE - plain text item.
+        <li class="news__list">
+          <p class="news__text news__date">08/2026:</p>
+          <p class="news__text">Your news goes here. A link looks like
+            <a class="news__link" target="_blank" rel="noreferrer" href="https://example.com">this one</a>.</p>
+        </li>
+        -->
+
+        <!-- TEMPLATE - item with a picture beside the text.
+        <li class="news__list news__list_flex">
+          <div class="news__text-box">
+            <p class="news__text news__date">08/2026:</p>
+            <p class="news__text">Your news goes here.</p>
+          </div>
+          <img src="./images/your-picture.jpg" alt="Describe the picture" class="news__img" loading="lazy"
+            decoding="async">
+        </li>
+        -->
+
+        <!-- TEMPLATE - item with a YouTube video under the text.
+        <li class="news__list">
+          <p class="news__text news__date">08/2026:</p>
+          <p class="news__text">Your news goes here.</p>
+          <div class="news__player">
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Describe the video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+          </div>
+        </li>
+        -->
+
+      </ul>
+    </section>
+
+    <!-- ---------------- Mission work ---------------- -->
+    <section class="band" id="work">
+      <h2 class="section__title">Mission work</h2>
+      <p class="band__intro">Alongside my own research I help run the missions themselves — planning what gets
+        observed, making sure the data that comes back is trustworthy, and helping shape the telescopes we haven't
+        built yet.</p>
+
+      <ul class="roles">
+
+        <li class="role">
+          <p class="role__label">Lead, Science Operations Center</p>
+          <h3 class="role__mission"><a target="_blank" rel="noreferrer" href="https://ixpe.msfc.nasa.gov/">IXPE</a>
+          </h3>
+          <p class="role__text">I direct the science program of NASA's Imaging X-ray Polarimetry Explorer, an
+            operating astrophysics mission, from observation planning through data validation and delivery to the
+            archive.</p>
+        </li>
+
+        <li class="role">
+          <p class="role__label">Science Principal Investigator</p>
+          <h3 class="role__mission">HEROIX</h3>
+          <p class="role__text">Science PI for the HEROIX Astrophysics MidEx mission concept study — defining what the
+            mission would need to measure, and what it could answer.</p>
+        </li>
+
+        <li class="role">
+          <p class="role__label">Project Science</p>
+          <h3 class="role__mission"><a target="_blank" rel="noreferrer"
+              href="https://chandra.harvard.edu/">Chandra</a></h3>
+          <p class="role__text">I support Chandra Project Science at Marshall, work that has run alongside every other
+            role here since 2018.</p>
+        </li>
+
+        <li class="role">
+          <p class="role__label">Science Lead, U.S. Archive</p>
+          <h3 class="role__mission"><a target="_blank" rel="noreferrer"
+              href="https://wwwastro.msfc.nasa.gov/artxc/">SRG/ART-XC</a></h3>
+          <p class="role__text">Science lead for the U.S. archive of ART-XC data, including a processing pipeline
+            carrying novel corrections for a mirror misalignment we identified during verification.</p>
+        </li>
+
+        <li class="role">
+          <p class="role__label">Project Scientist</p>
+          <h3 class="role__mission">SuperHERO</h3>
+          <p class="role__text">Project Scientist for the SuperHERO hard X-ray balloon telescope, supported by NASA's
+            APRA program.</p>
+        </li>
+
+      </ul>
+
+      <div class="pubs">
+        <p class="pubs__text">Over 40 peer-reviewed publications as first or contributing author, and more than 100
+          further papers as part of collaboration teams including the IXPE Science Working Groups, the HEXP concept
+          study, and XMM-SERVS. The work has been supported by roughly $2M in PI-led funding.</p>
+        <a class="button-outline" target="_blank" rel="noreferrer"
+          href="https://ui.adsabs.harvard.edu/#search/q=orcid%3A0000-0002-4945-5079&amp;sort=date+desc">Full list on
+          ADS</a>
+      </div>
+    </section>
+
+    <!-- ---------------- Leadership and service ---------------- -->
+    <section class="band" id="service">
+      <h2 class="section__title">Leadership and service</h2>
+
+      <div class="service">
+        <div class="service__row">
+          <p class="service__term">Community</p>
+          <p class="service__desc">Vice Chair of the Executive Committee for NASA's
+            <a target="_blank" rel="noreferrer"
+              href="https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/physpag/">Physics of
+              the Cosmos Program Analysis Group</a> (PhysPAG), and Co-Chair of the PhysPAG
+            <a target="_blank" rel="noreferrer"
+              href="https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/xr-sig/">X-ray
+              Science Interest Group</a> — both since 2022.</p>
+        </div>
+        <div class="service__row">
+          <p class="service__term">Mission concepts</p>
+          <p class="service__desc">Supported the Lynx flagship, NewAthena, the High Energy X-ray Probe, and HEROIX
+            concept studies.</p>
+        </div>
+        <div class="service__row">
+          <p class="service__term">Meetings</p>
+          <p class="service__desc">Chaired the Science and Local Organizing Committees for the International X-ray
+            Polarimetry Symposium, Huntsville, 2024.</p>
+        </div>
+        <div class="service__row">
+          <p class="service__term">Peer review</p>
+          <p class="service__desc">Referee for ApJ, ApJS, MNRAS and A&amp;A. Proposal reviewer for NASA Chandra,
+            NuSTAR, Swift, ADAP and the NASA Postdoctoral Program.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------- Contact ---------------- -->
+    <section class="contact" id="contact">
+      <h2 class="section__title">Get In Touch</h2>
+      <p class="contact__subtitle">Feel free to contact me if you have any questions about my research.</p>
+
+      <div class="contact__container">
+        <form class="form" id="contactForm" action="https://formspree.io/f/xrgoowqb" method="POST">
+          <label for="name">Name:</label>
+          <input type="text" name="name" id="name" class="form__input" autocomplete="name">
+
+          <label for="email">Email:</label>
+          <input type="email" name="email" id="email" class="form__input" autocomplete="email" required>
+
+          <label for="message">Message:</label>
+          <textarea name="message" id="message" class="form__message" required></textarea>
+
+          <button class="form__submit" type="submit">Submit</button>
+          <p class="form__status" id="formStatus" role="status" hidden></p>
+        </form>
+
+        <ul class="contact__list-box">
+          <li class="contact__list">
+            <svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg>
+            <p class="contact__list-text">NASA MSFC/ST12 <br>Huntsville, AL, 35812 <br>United States</p>
+          </li>
+          <li class="contact__list">
+            <svg class="icon" aria-hidden="true"><use href="#i-mobile"></use></svg>
+            <p class="contact__list-text">256-961-7897</p>
+          </li>
+          <li class="contact__list">
+            <svg class="icon" aria-hidden="true"><use href="#i-mail-bulk"></use></svg>
+            <p class="contact__list-text">chien-ting dot chen at nasa dot gov</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <ul class="footer__box">
+      <li>
+        <a class="footer__icon" target="_blank" rel="noreferrer"
+          href="https://ui.adsabs.harvard.edu/#search/q=orcid%3A0000-0002-4945-5079&amp;sort=date+desc">
+          <svg class="icon" aria-hidden="true"><use href="#i-rocket"></use></svg>
+          <span class="footer__label">ADS</span>
+        </a>
+      </li>
+      <li>
+        <a class="footer__icon" target="_blank" rel="noreferrer" href="https://github.com/CTJChen?tab=repositories">
+          <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+          <span class="footer__label">Github</span>
+        </a>
+      </li>
+      <li>
+        <a class="footer__icon" target="_blank" rel="noreferrer"
+          href="https://scholar.google.com/citations?user=dIh4svgAAAAJ&amp;hl=en">
+          <svg class="icon" aria-hidden="true"><use href="#i-google"></use></svg>
+          <span class="footer__label">Google Scholar</span>
+        </a>
+      </li>
+      <li>
+        <a class="footer__icon" target="_blank" rel="noreferrer"
+          href="https://www.researchgate.net/profile/Chien-Ting_Chen">
+          <svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg>
+          <span class="footer__label">ResearchGate</span>
+        </a>
+      </li>
+      <li>
+        <a class="footer__icon" target="_blank" rel="noreferrer"
+          href="https://www.linkedin.com/in/chien-ting-jan-chen-0b979546">
+          <svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+          <span class="footer__label">LinkedIn</span>
+        </a>
+      </li>
+    </ul>
+
+    <ul class="footer__copyright">
+      <li>&copy; Chien-Ting Chen, Last updated: August 2026</li>
+      <li>Images: courtesy of NOAO and NASA</li>
+      <li>Design: <a class="footer__link" target="_blank" rel="noreferrer"
+          href="https://iceicery.github.io/pesonal-website-react/">Pinwei Wu</a></li>
+    </ul>
+  </footer>
+
+  <script>
+    // ---- Floating nav panel: open, close, Esc ----
+    (function () {
+      var openBtn = document.getElementById('navOpen');
+      var closeBtn = document.getElementById('navClose');
+      var panel = document.getElementById('navPanel');
+
+      function setOpen(open) {
+        panel.hidden = !open;
+        openBtn.setAttribute('aria-expanded', String(open));
+        if (open) { closeBtn.focus(); } else { openBtn.focus(); }
+      }
+
+      openBtn.addEventListener('click', function () { setOpen(true); });
+      closeBtn.addEventListener('click', function () { setOpen(false); });
+
+      // Jumping to a section closes the panel behind you.
+      panel.querySelectorAll('.nav__button').forEach(function (link) {
+        link.addEventListener('click', function () { panel.hidden = true; openBtn.setAttribute('aria-expanded', 'false'); });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !panel.hidden) { setOpen(false); }
+      });
+    })();
+
+    // ---- Contact form: post to Formspree without leaving the page ----
+    // Without JavaScript the form still submits normally, so this is an
+    // enhancement rather than a requirement.
+    (function () {
+      var form = document.getElementById('contactForm');
+      var status = document.getElementById('formStatus');
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var button = form.querySelector('.form__submit');
+        button.disabled = true;
+
+        fetch(form.action, {
+          method: form.method,
+          body: new FormData(form),
+          headers: { Accept: 'application/json' }
+        }).then(function (response) {
+          if (!response.ok) { throw new Error('Bad response'); }
+          form.reset();
+          status.hidden = false;
+          status.textContent =
+            "Thanks, I've got your message. If you don't hear from me in two days, please email me directly at chien-ting dot chen at nasa dot gov.";
+          button.hidden = true;
+        }).catch(function () {
+          status.hidden = false;
+          status.textContent =
+            'Sorry — that message did not send. Please email me directly at chien-ting dot chen at nasa dot gov.';
+          button.disabled = false;
+        });
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
